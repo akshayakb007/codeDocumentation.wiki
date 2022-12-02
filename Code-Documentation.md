@@ -1,4 +1,4 @@
-```// main program
+/ main program
 **# C
 comments
 
