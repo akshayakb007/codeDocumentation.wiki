@@ -1,12 +1,9 @@
 ```// main program
 **# C
+comments
 
-include
-
-
-}```
-
-#include <stdio.h>    
+}
+```#include <stdio.h>    
 int main()    
 {    
     //Initialize array     
@@ -22,4 +19,4 @@ int main()
     }      
     printf("Sum of all the elements of an array: %d", sum);    
     return 0;    
-}
+}```
